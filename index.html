@@ -7,66 +7,68 @@
 	<title>Brians Ostebiks</title>
 </head>
 <body>
-	<div>
+	<header>
 		<a href="/">Brians Ostebiks</a>
-		<input type="button" value="Menu">
-		<div>
+		<input type="button" value="Menu" role="button" aria-label="Menu Button" aria-expanded="false" aria-controls="burger-menu">
+		<!-- <button aria-label="Header Menu Button" aria-expanded="false" aria-controls="burger-menu">Menu</button> -->
+		<!-- ku også bruge elementet <button></button> istedet fordi den har jo inbygget ARIA men vis det er det person SKAL bruge for en eller anden grund -->
+		<nav class="burger-menu">
 			<ul>
 				<li><a href="#!">Forside</a></li>
 				<li><a href="#!">Produkter</a></li>
 				<li><a href="#!">Historie</a></li>
 				<li><a href="#!">Kontakt</a></li>
 			</ul>
-		</div>
-	</div>
+		</nav>
+	</header>
 
-	<div>
+	<main>
 		<h1>Brians Ostebiks</h1>
 		<p>Velkommen til min lille forretning. Her kan du købe alverdens oste til fornuftige priser. Jeg elsker ost, og derfor kan du være sikker på, at jeg kun har det allerbedste til dig.</p>
 		
 		<h2>Særlige tilbud</h2>
-		<div>
+		<article>
 			<h3>Ældgammel Rochefort</h3>
-			<img src="https://placehold.co/200x200">
+			<img src="https://placehold.co/200x200" alt="placeholder image">
 			<p>Denne Rochefort kan kravle hen ad køkkenbordet helt af sig selv.</p>
 			<p>Kr. 97,50</p>
 			<a href="#!/produkter/4432">Læs mere</a>
-		</div>
-		<div>
+		</article>
+		<article>
 			<h3>Mild Brie</h3>
-			<img src="https://placehold.co/200x200">
+			<img src="https://placehold.co/200x200" alt="placeholder image">
 			<p>Hvidskimmelosten alle elsker.</p>
 			<p>Kr. 43,95</p>
 			<a href="#!/produkter/43329">Læs mere</a>
-		</div>
-		<div>
+		</article>
+		<article>
 			<h3>Potkäse</h3>
-			<img src="https://placehold.co/200x200">
+			<img src="https://placehold.co/200x200" alt="placeholder image">
 			<p>Min egen hjemmerørte potkäse.</p>
 			<p>Kr. 52,50</p>
 			<a href="#!/produkter/2342">Læs mere</a>
-		</div>
-	</div>
+		</article>
+	</main>
 
-	<div>
-		<div>
-			<p>Brians Ostebiks</p>
-			<p>Camembert Boulevard 42</p>
-			<p>4242 Nørre Osteved</p>
-			<p>Tlf.: 1243 5687</p>
-			<p><a href="mailto:cheesylove@briansostebiks.dk">cheesylove@briansostebiks.dk</a></p>
-		</div>
-		<div>
+	<footer>
+		<ul>
+			<li>Brians Ostebiks</li>
+			<li>Camembert Boulevard 42</li>
+			<li><address>4242 Nørre Osteved</address></li>
+			<li><a href="tel:124567">lf.: 1243 5687</a>T</li>
+			<li><a href="mailto:cheesylove@briansostebiks.dk">cheesylove@briansostebiks.dk</a></li>
+		</ul>
+		<section>
 			<h1>Find os her</h1>
 			<ul>
 				<li><a href="#!">Facebook</a></li>
 				<li><a href="#!">Instragram</a></li>
 				<li><a href="#!">Twitter</a></li>
 			</ul>
-		</div>
-		<div>
+		</section>
+		<small>
 			Ophavsret &copy; 2018 Brians Ostebiks. Alle rettigheder forbeholdes.
-		</div>
-	</div>
+		</small>
+	</footer>
 </body>
 </html>
